@@ -21,13 +21,15 @@ for (const source of sources) {
 function render(lang) {
   const zh = lang === 'zh';
   return [
-    '<a href="' + preview + '"><img src="./assets/cover.webp" width="100%" alt="MAGI-2.5 · BeatAPI · API preview"></a>',
+    '<a href="' + preview + '"><img src="./assets/cover.webp" width="100%" alt="MAGI-2.5 · BeatAPI · API overview"></a>',
     zh ? '# MAGI-2.5 单模型演示索引' : '# MAGI-2.5 Creator Examples',
-    zh ? '**[MAGI-2.5 API 预告](' + preview + ')** · [English](./README.md)' :
-         '**[MAGI-2.5 API preview](' + preview + ')** · [简体中文](./README.zh-CN.md)',
-    zh ? '截至 2026 年 12 月 29 日，BeatAPI 尚未开放 MAGI-2.5 API。点击片名查看作者在 X 发布的原帖。模型版本由作者标明，BeatAPI 尚未独立复现。' :
-         'As of December 29, 2026, the MAGI-2.5 API is coming soon on BeatAPI. Open each title to watch the original post on X. The creators identify the model used. BeatAPI has not independently reproduced these clips.',
-    ...sources.map(s => '**[' + s[lang][0] + '](' + s.post + ')** · ' + s.author + '\n\n' + s[lang][1])
+    zh ? '[BeatAPI 概览](' + preview + ') · **[Beta 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5-beta)** ｜ 预告期资料 · [GitBook](https://beatapi.gitbook.io/beatapi/model-guides/magi-2-5-api-guide) · [Spotify EP18](https://open.spotify.com/episode/4Ocvc2pnZ9D3D5NZxC58st) · [Zenodo 预印本](https://zenodo.org/records/25748790) · [English](./README.md)' :
+         '[BeatAPI overview](' + preview + ') · **[Beta API docs](https://beatapi.io/docs/api-reference/video-api/magi-2-5-beta)** | Earlier coverage · [GitBook](https://beatapi.gitbook.io/beatapi/model-guides/magi-2-5-api-guide) · [Spotify EP18](https://open.spotify.com/episode/4Ocvc2pnZ9D3D5NZxC58st) · [Zenodo preprint](https://zenodo.org/records/25748790) · [简体中文](./README.zh-CN.md)',
+    zh ? '点击片名查看作者在 X 发布的原帖。模型版本由作者标明，BeatAPI 尚未独立复现。' :
+         'Open each title to watch the original post on X. The creators identify the model used. BeatAPI has not independently reproduced these clips.',
+    ...sources.map(s => '**[' + s[lang][0] + '](' + s.post + ')** · ' + s.author + '\n\n' + s[lang][1]),
+    zh ? '[自托管成本研究 · 复现资料（v2026.12.1）](https://github.com/BeatAPI/open-weight-video-api-economics-benchmark/releases/tag/v2026.12.1) · [BeatAPI 画廊](https://beatapi.io/zh/magi-2-5-prompts)' :
+         '[Self-hosting cost study · replication files (v2026.12.1)](https://github.com/BeatAPI/open-weight-video-api-economics-benchmark/releases/tag/v2026.12.1) · [BeatAPI gallery](https://beatapi.io/magi-2-5-prompts)'
   ].join('\n\n') + '\n';
 }
 for (const lang of ['en','zh']) {
