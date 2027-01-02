@@ -48,10 +48,10 @@ const en = {
 # MAGI-2.5 Video Examples and Prompts
 
 MAGI-2.5 is Sand.ai's 1080p synced-audio video generation model (released December 28, 2026) for 4–30 second clips, \`@video1\` remakes, and shot extensions.
-The collection pairs three 1080p clips with complete prompts for the [MAGI-2.5 API](https://beatapi.io/magi-2-5-api) and reference settings from the [MAGI-2.5 API documentation](https://beatapi.io/docs/api-reference/video-api/magi-2-5-beta).
+The collection pairs three 1080p clips with complete prompts for the [MAGI-2.5 API](https://beatapi.io/magi-2-5-api) and reference settings from the [MAGI-2.5 API documentation](https://beatapi.io/docs/api-reference/video-api/magi-2-5).
 BeatAPI charges $1.20 per 4–30 second clip on \`magi-2.5-beta\` and automatically refunds failed or moderation-blocked jobs.
 
-[MAGI-2.5 video examples and prompts](https://beatapi.io/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/magi-2-5-api) · [MAGI-2.5 API documentation](https://beatapi.io/docs/api-reference/video-api/magi-2-5-beta) · [API pricing](https://beatapi.io/pricing) · [简体中文](./README.zh-CN.md)
+[MAGI-2.5 video examples and prompts](https://beatapi.io/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/magi-2-5-api) · [MAGI-2.5 API documentation](https://beatapi.io/docs/api-reference/video-api/magi-2-5) · [API pricing](https://beatapi.io/pricing) · [简体中文](./README.zh-CN.md)
 
 ## MAGI-2.5 API specs
 
@@ -95,10 +95,10 @@ const zh = {
 # MAGI-2.5 视频案例与提示词
 
 MAGI-2.5 是 Sand.ai 于 2026 年 12 月 28 日发布的 1080p 同步音画视频生成模型，支持 4–30 秒有声视频生成、\`@video1\` 改绘与镜头续写。
-本仓库收录三个 [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) 视频案例，附完整提示词与[MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5-beta)中的参考素材规则。
+本仓库收录三个 [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) 视频案例，附完整提示词与[MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5)中的参考素材规则。
 BeatAPI 对 \`magi-2.5-beta\` 的 4–30 秒成片统一收取每条 1.20 美元，任务失败或审核拦截时自动全额退款。
 
-[MAGI-2.5 视频案例与提示词画廊](https://beatapi.io/zh/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) · [MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5-beta) · [API 价格表](https://beatapi.io/zh/pricing) · [English](./README.md)
+[MAGI-2.5 视频案例与提示词画廊](https://beatapi.io/zh/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) · [MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5) · [API 价格表](https://beatapi.io/zh/pricing) · [English](./README.md)
 
 ## MAGI-2.5 API 规格与计费
 

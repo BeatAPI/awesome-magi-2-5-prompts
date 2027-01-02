@@ -3,10 +3,10 @@
 # MAGI-2.5 视频案例与提示词
 
 MAGI-2.5 是 Sand.ai 于 2026 年 12 月 28 日发布的 1080p 同步音画视频生成模型，支持 4–30 秒有声视频生成、`@video1` 改绘与镜头续写。
-本仓库收录三个 [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) 视频案例，附完整提示词与[MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5-beta)中的参考素材规则。
+本仓库收录三个 [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) 视频案例，附完整提示词与[MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5)中的参考素材规则。
 BeatAPI 对 `magi-2.5-beta` 的 4–30 秒成片统一收取每条 1.20 美元，任务失败或审核拦截时自动全额退款。
 
-[MAGI-2.5 视频案例与提示词画廊](https://beatapi.io/zh/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) · [MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5-beta) · [API 价格表](https://beatapi.io/zh/pricing) · [English](./README.md)
+[MAGI-2.5 视频案例与提示词画廊](https://beatapi.io/zh/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) · [MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5) · [API 价格表](https://beatapi.io/zh/pricing) · [English](./README.md)
 
 ## MAGI-2.5 API 规格与计费
 
