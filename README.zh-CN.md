@@ -6,7 +6,7 @@ MAGI-2.5 是 Sand.ai 于 2026 年 12 月 28 日发布的 1080p 同步音画视�
 本仓库收录三个 [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) 视频案例，附完整提示词与[MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5)中的参考素材规则。
 BeatAPI 对 `magi-2.5-beta` 的 4–30 秒成片统一收取每条 1.20 美元，任务失败或审核拦截时自动全额退款。
 
-[MAGI-2.5 视频案例与提示词画廊](https://beatapi.io/zh/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) · [MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5) · [API 价格表](https://beatapi.io/zh/pricing) · [English](./README.md)
+[MAGI-2.5 视频案例与提示词画廊](https://beatapi.io/zh/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) · [MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5) · [API 价格表](https://beatapi.io/zh/pricing) · [视频教程](#视频教程) · [English](./README.md)
 
 ## MAGI-2.5 API 规格与计费
 
@@ -66,6 +66,20 @@ BeatAPI 对 `magi-2.5-beta` 的 4–30 秒成片统一收取每条 1.20 美元�
 ```text
 将 @Video 1 重制为实拍镜头。完整保留原有镜头顺序、景别构图、人物走位与每个动作的时间点。弓箭手是一位留着银色短波波头的真实年轻女性，身穿黑色无袖上衣与浅色外套。怪物是一名围着红围巾、四肢着地狂奔且牙齿密集的真实男子。场景为厚重阴云下被海风打湿的真实混凝土码头。阴天自然光、真实皮肤质感、真实织物与真实海水。不要线条描边、不要赛璐珞着色、不要速度线、不要任何文字。
 ```
+
+## 视频教程
+
+[![MAGI-2.5 API Beta | $1.20 per 1080p Video with Sound, Pricing & Python Guide](https://i.ytimg.com/vi/uOxIEkwsLIw/maxresdefault.jpg)](https://www.youtube.com/watch?v=uOxIEkwsLIw)
+
+YouTube 英文主教程（3 分 25 秒）：[MAGI-2.5 API Beta | $1.20 per 1080p Video with Sound, Pricing & Python Guide](https://www.youtube.com/watch?v=uOxIEkwsLIw)
+
+- `00:00` MAGI-2.5 API Live Overview
+- `00:35` MAGI-2.5 vs MAGI-2 (482B Open Weights)
+- `01:20` Real Pricing & Multi-Model Routing Math
+- `02:10` MAGI-2.5 Beta API Request & Limits
+- `02:50` Quick Start & Migration Links
+
+YouTube 俄语版本（3 分 24 秒）：[MAGI-2.5 API Beta | 120 ₽/видео в 1080p со звуком, цены и пример на Python](https://www.youtube.com/watch?v=UN4KIm1tjnQ)
 
 ## 提示词结构与多模态参考规则
 

@@ -6,7 +6,7 @@ MAGI-2.5 is Sand.ai's 1080p synced-audio video generation model (released Decemb
 The collection pairs three 1080p clips with complete prompts for the [MAGI-2.5 API](https://beatapi.io/magi-2-5-api) and reference settings from the [MAGI-2.5 API documentation](https://beatapi.io/docs/api-reference/video-api/magi-2-5).
 BeatAPI charges $1.20 per 4–30 second clip on `magi-2.5-beta` and automatically refunds failed or moderation-blocked jobs.
 
-[MAGI-2.5 video examples and prompts](https://beatapi.io/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/magi-2-5-api) · [MAGI-2.5 API documentation](https://beatapi.io/docs/api-reference/video-api/magi-2-5) · [API pricing](https://beatapi.io/pricing) · [简体中文](./README.zh-CN.md)
+[MAGI-2.5 video examples and prompts](https://beatapi.io/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/magi-2-5-api) · [MAGI-2.5 API documentation](https://beatapi.io/docs/api-reference/video-api/magi-2-5) · [API pricing](https://beatapi.io/pricing) · [Video walkthrough](#video-walkthrough) · [简体中文](./README.zh-CN.md)
 
 ## MAGI-2.5 API specs
 
@@ -66,6 +66,20 @@ Cinematic anamorphic 16:9 film shot at golden dawn inside a vintage wood-paneled
 ```text
 Remake @Video 1 as live-action footage. Keep the order of shots, the framing, the staging and the timing of every action. The archer is a real young woman with a short silver bob, a black sleeveless top and a pale jacket. The creature is a real man with a red scarf, running on all fours, with too many teeth. The place is a real concrete pier under a heavy grey sky, wet from the sea. Overcast daylight, natural skin, real fabric, real water. No drawn lines, no cel shading, no speed lines, no text.
 ```
+
+## Video walkthrough
+
+[![MAGI-2.5 API Beta | $1.20 per 1080p Video with Sound, Pricing & Python Guide](https://i.ytimg.com/vi/uOxIEkwsLIw/maxresdefault.jpg)](https://www.youtube.com/watch?v=uOxIEkwsLIw)
+
+Watch the 3m25s English walkthrough on YouTube: [MAGI-2.5 API Beta | $1.20 per 1080p Video with Sound, Pricing & Python Guide](https://www.youtube.com/watch?v=uOxIEkwsLIw)
+
+- `00:00` MAGI-2.5 API Live Overview
+- `00:35` MAGI-2.5 vs MAGI-2 (482B Open Weights)
+- `01:20` Real Pricing & Multi-Model Routing Math
+- `02:10` MAGI-2.5 Beta API Request & Limits
+- `02:50` Quick Start & Migration Links
+
+Russian version (3m24s): [MAGI-2.5 API Beta | 120 ₽/видео в 1080p со звуком, цены и пример на Python](https://www.youtube.com/watch?v=UN4KIm1tjnQ)
 
 ## Prompt Structure and Multimodal Reference Rules
 

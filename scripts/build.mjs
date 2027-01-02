@@ -51,7 +51,7 @@ MAGI-2.5 is Sand.ai's 1080p synced-audio video generation model (released Decemb
 The collection pairs three 1080p clips with complete prompts for the [MAGI-2.5 API](https://beatapi.io/magi-2-5-api) and reference settings from the [MAGI-2.5 API documentation](https://beatapi.io/docs/api-reference/video-api/magi-2-5).
 BeatAPI charges $1.20 per 4–30 second clip on \`magi-2.5-beta\` and automatically refunds failed or moderation-blocked jobs.
 
-[MAGI-2.5 video examples and prompts](https://beatapi.io/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/magi-2-5-api) · [MAGI-2.5 API documentation](https://beatapi.io/docs/api-reference/video-api/magi-2-5) · [API pricing](https://beatapi.io/pricing) · [简体中文](./README.zh-CN.md)
+[MAGI-2.5 video examples and prompts](https://beatapi.io/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/magi-2-5-api) · [MAGI-2.5 API documentation](https://beatapi.io/docs/api-reference/video-api/magi-2-5) · [API pricing](https://beatapi.io/pricing) · [Video walkthrough](#video-walkthrough) · [简体中文](./README.zh-CN.md)
 
 ## MAGI-2.5 API specs
 
@@ -67,6 +67,19 @@ BeatAPI charges $1.20 per 4–30 second clip on \`magi-2.5-beta\` and automatica
 | Failed-job refund | Automatic 100% refund for failed or moderation-blocked jobs |
 
 ## 1080p Video Examples with Copyable Prompts`,
+  walkthrough: `## Video walkthrough
+
+[![MAGI-2.5 API Beta | $1.20 per 1080p Video with Sound, Pricing & Python Guide](https://i.ytimg.com/vi/uOxIEkwsLIw/maxresdefault.jpg)](https://www.youtube.com/watch?v=uOxIEkwsLIw)
+
+Watch the 3m25s English walkthrough on YouTube: [MAGI-2.5 API Beta | $1.20 per 1080p Video with Sound, Pricing & Python Guide](https://www.youtube.com/watch?v=uOxIEkwsLIw)
+
+- \`00:00\` MAGI-2.5 API Live Overview
+- \`00:35\` MAGI-2.5 vs MAGI-2 (482B Open Weights)
+- \`01:20\` Real Pricing & Multi-Model Routing Math
+- \`02:10\` MAGI-2.5 Beta API Request & Limits
+- \`02:50\` Quick Start & Migration Links
+
+Russian version (3m24s): [MAGI-2.5 API Beta | 120 ₽/видео в 1080p со звуком, цены и пример на Python](https://www.youtube.com/watch?v=UN4KIm1tjnQ)`,
   guide: `## Prompt Structure and Multimodal Reference Rules
 
 Give each camera move a time range. In the coffee bar scene, keep rain audible through all three shots, then specify the exact line at 7–10 seconds. In the train scene, switch from rail noise to wind at the five-second cut.
@@ -98,7 +111,7 @@ MAGI-2.5 是 Sand.ai 于 2026 年 12 月 28 日发布的 1080p 同步音画视�
 本仓库收录三个 [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) 视频案例，附完整提示词与[MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5)中的参考素材规则。
 BeatAPI 对 \`magi-2.5-beta\` 的 4–30 秒成片统一收取每条 1.20 美元，任务失败或审核拦截时自动全额退款。
 
-[MAGI-2.5 视频案例与提示词画廊](https://beatapi.io/zh/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) · [MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5) · [API 价格表](https://beatapi.io/zh/pricing) · [English](./README.md)
+[MAGI-2.5 视频案例与提示词画廊](https://beatapi.io/zh/magi-2-5-prompts) · [MAGI-2.5 API](https://beatapi.io/zh/magi-2-5-api) · [MAGI-2.5 接口文档](https://beatapi.io/docs/api-reference/video-api/magi-2-5) · [API 价格表](https://beatapi.io/zh/pricing) · [视频教程](#视频教程) · [English](./README.md)
 
 ## MAGI-2.5 API 规格与计费
 
@@ -114,6 +127,19 @@ BeatAPI 对 \`magi-2.5-beta\` 的 4–30 秒成片统一收取每条 1.20 美元
 | 失败退款 | 任务失败或审核拦截时自动全额退款 |
 
 ## 1080p 视频案例与可复制提示词`,
+  walkthrough: `## 视频教程
+
+[![MAGI-2.5 API Beta | $1.20 per 1080p Video with Sound, Pricing & Python Guide](https://i.ytimg.com/vi/uOxIEkwsLIw/maxresdefault.jpg)](https://www.youtube.com/watch?v=uOxIEkwsLIw)
+
+YouTube 英文主教程（3 分 25 秒）：[MAGI-2.5 API Beta | $1.20 per 1080p Video with Sound, Pricing & Python Guide](https://www.youtube.com/watch?v=uOxIEkwsLIw)
+
+- \`00:00\` MAGI-2.5 API Live Overview
+- \`00:35\` MAGI-2.5 vs MAGI-2 (482B Open Weights)
+- \`01:20\` Real Pricing & Multi-Model Routing Math
+- \`02:10\` MAGI-2.5 Beta API Request & Limits
+- \`02:50\` Quick Start & Migration Links
+
+YouTube 俄语版本（3 分 24 秒）：[MAGI-2.5 API Beta | 120 ₽/видео в 1080p со звуком, цены и пример на Python](https://www.youtube.com/watch?v=UN4KIm1tjnQ)`,
   guide: `## 提示词结构与多模态参考规则
 
 按时间段写出运镜和声音。咖啡馆的雨声贯穿三个镜头，人物在第 7–10 秒说出指定台词。列车在第 5 秒切到航拍，铁轨声随之换成风声。
@@ -161,11 +187,26 @@ for (const [lang, copy] of Object.entries({en, zh})) {
   const content = [
     copy.intro,
     ...showcases.map(item => example(item, lang)),
+    copy.walkthrough,
     copy.guide,
     ...sources.map(s => `**[${s[lang][0]}](${s.post}) · ${s.author}**\n\n${s[lang][1]}`),
     copy.companions
   ].join('\n\n') + '\n';
-  assert(!/[\u2014\uff1b]|[?&](?:utm_|ch=)|\bbeta\b/i.test(content.replaceAll('magi-2.5-beta', '').replaceAll('/docs/api-reference/video-api/magi-2-5-beta', '')));
+  assert(content.includes('https://www.youtube.com/watch?v=uOxIEkwsLIw'));
+  assert(content.includes('https://www.youtube.com/watch?v=UN4KIm1tjnQ'));
+  const urls = content.match(/https?:\/\/[^\s)"'>]+/g) || [];
+  for (const u of urls) {
+    assert(
+      /^https:\/\/(?:beatapi\.io\/(?:(?:zh\/)?(?:magi-2-5-prompts|magi-2-5-api|pricing)|docs\/api-reference\/video-api\/magi-2-5)|cdn\.beatapi\.io\/[\w./-]+|github\.com\/BeatAPI\/[\w.-]+|x\.com\/[a-zA-Z0-9_]{1,15}\/status\/\d+|www\.youtube\.com\/watch\?v=(?:uOxIEkwsLIw|UN4KIm1tjnQ)|i\.ytimg\.com\/vi\/uOxIEkwsLIw\/maxresdefault\.jpg)$/.test(u),
+      `Unexpected URL: ${u}`
+    );
+  }
+  assert(!/[\u2014\uff1b]|[?&](?:utm_|ch=)|\bbeta\b/i.test(
+    content
+      .replaceAll('magi-2.5-beta', '')
+      .replaceAll('MAGI-2.5 API Beta', '')
+      .replaceAll('MAGI-2.5 Beta API', '')
+  ));
   if (process.argv.includes('--check')) assert.equal(readFileSync(file, 'utf8'), content);
   else writeFileSync(file, content);
 }
